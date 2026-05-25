@@ -1,0 +1,11 @@
+{
+    "employee_id": "emp001",
+    "employee_name": "amee",
+    "steps_completed": [
+        "front",
+        "left",
+        "right",
+        "up",
+        "down"
+    ]
+}

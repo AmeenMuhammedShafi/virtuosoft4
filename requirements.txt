@@ -1,0 +1,9 @@
+numpy
+onnxruntime
+insightface
+ultralytics
+scipy
+pyyaml
+filterpy
+lap
+sqlalchemy

@@ -1,0 +1,95 @@
+system:
+
+  camera_id: "vault_cam_01"
+
+  max_people_allowed: 2
+
+  recognition_interval: 20
+
+  recognition_confidence: 0.50
+
+  liveness_enabled: true
+
+  snapshot_on_alert: true
+
+  debug_overlay: true
+
+  log_level: "INFO"
+
+# =====================================================
+# DETECTION
+# =====================================================
+
+detection:
+
+  person_model_path: "models/yolov8n.onnx"
+
+  confidence_threshold: 0.45
+
+  image_size: 640
+
+# =====================================================
+# TRACKING
+# =====================================================
+
+tracking:
+
+  tracker_type: "bytetrack"
+
+  track_buffer: 30
+
+  match_threshold: 0.8
+
+  minimum_track_confidence: 0.5
+
+# =====================================================
+# FACE RECOGNITION
+# =====================================================
+
+recognition:
+
+  provider: "cpu"
+
+  face_model: "buffalo_l"
+
+  similarity_threshold: 0.50
+
+  minimum_face_size: 80
+
+# =====================================================
+# STORAGE
+# =====================================================
+
+storage:
+
+  embeddings_dir: "storage/embeddings"
+
+  snapshots_dir: "storage/snapshots"
+
+  logs_dir: "storage/logs"
+
+# =====================================================
+# ALERTS
+# =====================================================
+
+alerts:
+
+  unknown_person: true
+
+  spoof_attempt: true
+
+  multiple_people: true
+
+# =====================================================
+# OVERLAY
+# =====================================================
+
+overlay:
+
+  draw_boxes: true
+
+  draw_labels: true
+
+  draw_confidence: true
+
+  draw_rules: true
